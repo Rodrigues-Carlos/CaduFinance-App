@@ -1,0 +1,1 @@
+export const tokens = { colors: { base: "#0a0e1a", surface: "#111827", elevated: "#171f30", hover: "#202a3e", primary: "#7187ff", positive: "#45c891", danger: "#e56b7d", warning: "#f0a14a" }, space: [4, 8, 12, 16, 24, 32, 48], radius: "14px" };
